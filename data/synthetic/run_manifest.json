@@ -1,0 +1,25 @@
+{
+  "release": "1.0.0",
+  "input_kind": "synthetic",
+  "research_cutoff": "2026-12-10",
+  "years": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "seed": 47281,
+  "paths": 20000,
+  "sensitivity_paths": 7500,
+  "inputs_sha256": "b23a140fd029979dfbc5514e6f891b7c5a454cf6e3941576c59c9dd071e5e1fe",
+  "config_sha256": "ce0879f582dbc1ce5bd3b00729a05fe8b07fe269bf5c33e72c32c3915577a7cc",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "zero_shock_max_abs_residual": 1.7763568394002505e-15,
+  "operating_path_max_abs_residual": 6.0254023992456496e-12
+}

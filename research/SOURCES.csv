@@ -1,3 +1,7 @@
 source_id,publisher,document,period,public_link,use_in_release,included_data
-SEC01,Stellantis N.V.,Annual Report and Form 20-F,FY2025,https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm,"Historical disclosure, operating segments and accounting context",None
-SEC02,Stellantis N.V.,Interim Report,Q3 and 9M 2026,https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/stellantisnvq32026interimr.htm,"Industrial free cash flow definitions and liquidity disclosures",None
+SEC01,Stellantis N.V.,Annual Report and Form 20-F,FY 2025,https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm,Industrial free cash flow and accounting perimeter,FY 2024 and FY 2025 reconciliation figures
+SEC02,Stellantis N.V.,Interim Report,Q3 and 9M 2026,https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/stellantisnvq32026interimr.htm,Industrial cash flow bridge and North America discussion,9M 2025 and 9M 2026 reconciliation figures
+US25Q1,FCA US LLC,U.S. sales release,Q1 2025,https://www.prnewswire.com/news-releases/fca-us-reports-first-quarter-2025-us-sales-results-302417663.html,U.S. Ram 1500 year-over-year comparison,Two total-sales counts and one rounded retail change
+US25Q2,FCA US LLC,U.S. sales release,Q2 2025,https://www.prnewswire.com/news-releases/fca-us-reports-second-quarter-2025-us-sales-results-302496258.html,U.S. Ram 1500 year-over-year comparison,Two total-sales counts and one rounded retail change
+US26Q2,Stellantis,U.S. sales release,Q2 2026,https://www.prnewswire.com/news-releases/stellantis-reports-us-sales-gains-in-first-half-2026-302816096.html,U.S. Ram 1500 year-over-year comparison,Two total-sales counts and one rounded retail change
+US26Q3,Stellantis,U.S. sales release,Q3 2026,https://www.prnewswire.com/news-releases/stellantis-reports-q3-sales-302896446.html,U.S. Ram 1500 year-over-year comparison,Two total-sales counts and one rounded retail change

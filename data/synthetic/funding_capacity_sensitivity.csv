@@ -1,0 +1,4 @@
+scenario,paths,refinancing_anchor,bond_capacity,rcf_limit,annual_equity_cap,cash_floor_breach,hard_cash_need,peak_hard_cash_need_p99
+Central,20000,0.82,1250,2500,850,0.38545,0.06915,6298.897959
+Tight credit,20000,0.55,687.5,1875,850,0.5337,0.14665,9677.353577
+No new equity,20000,0.82,1250,2500,0,0.3899,0.07055,6312.109553

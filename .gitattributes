@@ -1,0 +1,2 @@
+config/simulation_parameters.json text eol=lf
+data/synthetic_anchors.json text eol=lf

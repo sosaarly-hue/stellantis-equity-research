@@ -1,17 +1,13 @@
 # Publication readiness
 
-The 28-file allowlist is staged locally. Publication awaits the owner’s authorization and licensing decision. The demonstration, input contract, tests and six charts can be reviewed as a standalone portfolio project. [Complete manifest](MANIFEST.md) · [Validation and reproducibility](research/VALIDATION.md)
+Research release 2.0 is prepared as working-tree changes in the existing public repository checkout. The simulation code, tests, dependency pins, remote and Git history were preserved. V2.0 separates issuer evidence and financial observations from the synthetic software demonstration. [Complete manifest](MANIFEST.md) · [Executed checks](research/VALIDATION.md)
 
-## Excluded material
+| Material | Publication treatment |
+| --- | --- |
+| Original methods, research reasoning and code | Included as original documentation, existing software and a standalone exhibit builder. |
+| Public issuer facts | Included as short numerical extracts from issuer releases and financial filings, with direct links and separately derived figures. No issuer documents, release artwork or vendor datasets are redistributed. |
+| Issuer-specific 100,000-path Monte Carlo | The experiment, financial controls and historical validation are described. Rights over dependent private forecast assumptions and derived outputs have not been established, so the inputs, values, chart images and position conclusion are excluded. |
+| Confidential inputs and memoranda | Original competition instructions, case workbook and forecasts, internal audit material, submissions and unpublished research exhibits are excluded. |
+| Other excluded material | Dealer records and identifiers, restricted vendor data, local paths, account information, environment files, caches, logs and derived temporary files. |
 
-- Private workbooks, workbook adapters, private source reports, the original competition materials, underlying forecasts, derived results, exhibits and submissions.
-- Downloaded vendor data, issuer document copies, dealer records and vehicle identifiers, market prices, browser data, and notebook outputs.
-- Existing Git history, machine-specific paths, account information, credential and environment files, caches, temporary files, and generated run folders.
-
-The included data and figures are synthetic. The source register contains public links to issuer disclosures. The package does not redistribute those filings or any extracted data tables.
-
-## Security and rights
-
-All allowlisted text files were reviewed for secrets, local paths, account and vehicle identifiers and private references. Detect Secrets 1.5.0 returned zero findings. The six PNGs were visually inspected and their metadata contains only Matplotlib software and DPI entries. No repository history or remote is included.
-
-The owner should confirm publication rights over the retained project code, prose and figures and select a license if they choose to grant reuse. The release contains no license file. The software dependencies install separately under their respective licenses.
+The publication uses an explicit file allowlist. Review covers text, public source data, chart metadata and independence from private inputs. Detect Secrets flagged two hexadecimal strings. Both were independently confirmed as SHA-256 checksums of the included synthetic inputs and configuration. No credential findings remained. There is no license file or new licensing claim. Third-party dependencies install independently. The release leaves decisions about reuse licensing and any later disclosure of private results with the rights holder.

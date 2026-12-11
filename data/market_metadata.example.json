@@ -1,0 +1,7 @@
+{
+  "symbol": "EXAMPLE",
+  "exchange": "EXAMPLE",
+  "currency": "EUR",
+  "source_url": "https://example.org/",
+  "adjustment": "Describe the verified treatment of splits, dividends and corporate actions."
+}
